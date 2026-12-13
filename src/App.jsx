@@ -111,6 +111,7 @@ function App() {
           <Route path="/future" element={<CategoryPage category="Future"/>}/>
           <Route path="/all" element={<AllTenses/>}/>
           <Route path="/structure" element={<StructurePage/>}/>
+          <Route path="/structure/:structureId" element={<StructurePage/>}/>
           <Route path="/tense/:slug" element={<TensePage onNotify={setSnackbar}/>}/>
           <Route path="/practice" element={<Practice/>}/>
           <Route path="/practice/:slug" element={<Practice/>}/>
