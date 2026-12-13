@@ -1,0 +1,148 @@
+export const grammarStructures = [
+  {
+    id: 'let',
+    title: 'LET',
+    subtitle: 'All Important Usage Scenarios',
+    introduction: 'The word LET is used in several situations in daily spoken English. It does not have only one meaning. Its meaning changes according to the situation.',
+    scenarios: [
+      {
+        number: 1,
+        title: 'Giving Permission',
+        hindiMeaning: 'अनुमति देना',
+        explanation: 'इस structure का प्रयोग तब किया जाता है जब हम किसी व्यक्ति को कोई काम करने की अनुमति देते हैं या उसे कुछ करने की इजाजत देते हैं।',
+        examples: [
+          { hindi: 'उसे अंदर आने दो।', english: 'Let him come inside.' },
+          { hindi: 'बच्चों को खेलने दो।', english: 'Let the children play.' },
+          { hindi: 'मुझे गाड़ी चलाने दो।', english: 'Let me drive the car.' },
+        ],
+      },
+      {
+        number: 2,
+        title: 'Allowing Someone to Do Something',
+        hindiMeaning: 'किसी को कुछ करने देना',
+        explanation: 'इस structure का प्रयोग तब किया जाता है जब हम किसी व्यक्ति को अपनी इच्छा से कोई काम करने देते हैं या उसके काम में रुकावट नहीं डालते हैं।',
+        examples: [
+          { hindi: 'उसे अपना काम करने दो।', english: 'Let him do his work.' },
+          { hindi: 'मुझे कोशिश करने दो।', english: 'Let me try.' },
+          { hindi: 'उन्हें फैसला लेने दो।', english: 'Let them make a decision.' },
+        ],
+      },
+      {
+        number: 3,
+        title: 'Making a Request',
+        hindiMeaning: 'अनुरोध करना',
+        explanation: 'इस structure का प्रयोग तब किया जाता है जब हम किसी से विनम्रतापूर्वक कोई काम करने की अनुमति मांगते हैं या किसी काम को करने का अवसर मांगते हैं।',
+        examples: [
+          { hindi: 'मुझे बोलने दीजिए।', english: 'Let me speak.' },
+          { hindi: 'मुझे समझाने दीजिए।', english: 'Let me explain.' },
+          { hindi: 'मुझे आपकी मदद करने दीजिए।', english: 'Let me help you.' },
+        ],
+      },
+      {
+        number: 4,
+        title: 'Making Suggestions',
+        hindiMeaning: 'सुझाव देना',
+        explanation: 'इस structure का प्रयोग तब किया जाता है जब हम किसी व्यक्ति या समूह को मिलकर कोई काम करने का सुझाव देते हैं।',
+        formula: "Let's + V1 + Object",
+        examples: [
+          { hindi: 'चलो बाहर चलते हैं।', english: "Let's go outside." },
+          { hindi: 'चलो क्रिकेट खेलते हैं।', english: "Let's play cricket." },
+          { hindi: 'चलो अंग्रेजी सीखते हैं।', english: "Let's learn English." },
+        ],
+      },
+      {
+        number: 5,
+        title: 'Making Negative Suggestions',
+        hindiMeaning: 'नकारात्मक सुझाव देना',
+        explanation: 'इस structure का प्रयोग तब किया जाता है जब हम किसी व्यक्ति या समूह को कोई काम न करने का सुझाव देते हैं।',
+        formula: "Let's not + V1 + Object",
+        examples: [
+          { hindi: 'चलो समय बर्बाद नहीं करते हैं।', english: "Let's not waste time." },
+          { hindi: 'चलो बाहर नहीं जाते हैं।', english: "Let's not go outside." },
+          { hindi: 'चलो इस बारे में बात नहीं करते हैं।', english: "Let's not talk about this." },
+        ],
+      },
+      {
+        number: 6,
+        title: 'Preventing Someone from Doing Something',
+        hindiMeaning: 'किसी को कोई काम करने से रोकना',
+        explanation: 'इस structure का प्रयोग तब किया जाता है जब हम किसी व्यक्ति को कोई काम करने से रोकना चाहते हैं या उसे किसी काम की अनुमति नहीं देना चाहते हैं।',
+        formula: "Don't let + Object + V1",
+        examples: [
+          { hindi: 'उसे बाहर मत जाने दो।', english: "Don't let him go outside." },
+          { hindi: 'बच्चों को शोर मत करने दो।', english: "Don't let the children make noise." },
+          { hindi: 'उसे गाड़ी मत चलाने दो।', english: "Don't let him drive the car." },
+        ],
+      },
+      {
+        number: 7,
+        title: 'Giving Someone an Opportunity',
+        hindiMeaning: 'किसी को अवसर देना',
+        explanation: 'इस structure का प्रयोग तब किया जाता है जब हम किसी व्यक्ति को अपनी क्षमता दिखाने, कुछ सीखने या कोई काम करने का मौका देते हैं।',
+        examples: [
+          { hindi: 'उसे अपनी प्रतिभा दिखाने दो।', english: 'Let him show his talent.' },
+          { hindi: 'मुझे एक मौका दो।', english: 'Let me have a chance.' },
+          { hindi: 'उसे अपनी गलती सुधारने दो।', english: 'Let him correct his mistake.' },
+        ],
+      },
+      {
+        number: 8,
+        title: 'Allowing Someone to Express Their Feelings',
+        hindiMeaning: 'किसी को अपनी भावनाएं व्यक्त करने देना',
+        explanation: 'इस structure का प्रयोग तब किया जाता है जब हम किसी व्यक्ति को अपनी बात कहने, अपनी भावनाएं व्यक्त करने या अपनी राय रखने का अवसर देते हैं।',
+        examples: [
+          { hindi: 'उसे अपनी बात कहने दो।', english: 'Let him express himself.' },
+          { hindi: 'उसे रोने दो।', english: 'Let him cry.' },
+          { hindi: 'मुझे अपनी भावनाएं व्यक्त करने दो।', english: 'Let me express my feelings.' },
+        ],
+      },
+      {
+        number: 9,
+        title: 'Asking Someone to Leave Something or Someone Alone',
+        hindiMeaning: 'किसी को परेशान न करना / अकेला छोड़ना',
+        explanation: 'इस structure का प्रयोग तब किया जाता है जब हम किसी को किसी व्यक्ति या चीज में दखल न देने, परेशान न करने या उसे उसके हाल पर छोड़ देने के लिए कहते हैं।',
+        note: 'इस situation में अक्सर Leave का प्रयोग होता है, LET का नहीं।',
+        examples: [
+          { hindi: 'मुझे अकेला छोड़ दो।', english: 'Leave me alone.' },
+          { hindi: 'उसे परेशान मत करो।', english: "Don't bother him." },
+          { hindi: 'मेरे सामान को मत छुओ।', english: 'Leave my belongings alone.' },
+        ],
+      },
+      {
+        number: 10,
+        title: 'Asking Someone to Know or Inform',
+        hindiMeaning: 'किसी को जानकारी देना',
+        explanation: 'इस structure का प्रयोग तब किया जाता है जब हम किसी व्यक्ति को कोई जानकारी देने या किसी बात से अवगत कराने के लिए कहते हैं।',
+        formula: 'Let + Person + Know',
+        examples: [
+          { hindi: 'मुझे बताना।', english: 'Let me know.' },
+          { hindi: 'मुझे अपने फैसले के बारे में बताना।', english: 'Let me know about your decision.' },
+          { hindi: 'मुझे बताना कि तुम कब आओगे।', english: 'Let me know when you will come.' },
+        ],
+      },
+      {
+        number: 11,
+        title: 'Giving Permission to Leave',
+        hindiMeaning: 'किसी को जाने देना',
+        explanation: 'इस structure का प्रयोग तब किया जाता है जब हम किसी व्यक्ति को किसी जगह से जाने की अनुमति देते हैं या उसे रोकना बंद कर देते हैं।',
+        examples: [
+          { hindi: 'उसे जाने दो।', english: 'Let him go.' },
+          { hindi: 'मुझे घर जाने दो।', english: 'Let me go home.' },
+          { hindi: 'उन्हें जाने दो।', english: 'Let them leave.' },
+        ],
+      },
+      {
+        number: 12,
+        title: 'Expressing Hope or Wish',
+        hindiMeaning: 'आशा या इच्छा व्यक्त करना',
+        explanation: 'इस structure का प्रयोग तब किया जाता है जब हम किसी के लिए अच्छी कामना करते हैं, किसी घटना के होने की इच्छा रखते हैं या कोई प्रार्थना व्यक्त करते हैं।',
+        formula: 'Let + Subject + V1 / Be',
+        examples: [
+          { hindi: 'भगवान सबकी मदद करें।', english: 'May God help everyone.' },
+          { hindi: 'ऐसा होने दो।', english: 'Let it happen.' },
+          { hindi: 'शांति बनी रहे।', english: 'Let there be peace.' },
+        ],
+      },
+    ],
+  },
+];
