@@ -24,6 +24,7 @@ import ExpandLessIcon from '@mui/icons-material/ExpandLess';
 import { tenses, examplesByTense } from './data/tenseData';
 import StructurePage from './pages/StructurePage';
 import VerbsPage from './pages/VerbsPage';
+import VocabularyPage from './pages/VocabularyPage';
 import './App.css';
 
 const drawerWidth = 260;
@@ -64,6 +65,7 @@ function App() {
     {label:'All Tenses',icon:<CategoryIcon />,to:'/all'},
     {label:'Structure',icon:<CategoryIcon />,to:'/structure'},
     {label:'Verbs',icon:<CategoryIcon />,to:'/verbs'},
+    {label:'Vocabulary',icon:<CategoryIcon />,to:'/vocabulary'},
     {label:'Practice Exercises',icon:<QuizIcon />,to:'/practice'},
     {label:'Bookmarks',icon:<BookmarkIcon />,to:'/bookmarks'}
   ];
@@ -115,6 +117,7 @@ function App() {
           <Route path="/structure" element={<StructurePage/>}/>
           <Route path="/structure/:structureId" element={<StructurePage/>}/>
           <Route path="/verbs" element={<VerbsPage/>}/>
+          <Route path="/vocabulary" element={<VocabularyPage/>}/>
           <Route path="/tense/:slug" element={<TensePage onNotify={setSnackbar}/>}/>
           <Route path="/practice" element={<Practice/>}/>
           <Route path="/practice/:slug" element={<Practice/>}/>
