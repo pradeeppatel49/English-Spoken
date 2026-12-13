@@ -23,6 +23,7 @@ import CheckCircleIcon from '@mui/icons-material/CheckCircle';
 import ExpandLessIcon from '@mui/icons-material/ExpandLess';
 import { tenses, examplesByTense } from './data/tenseData';
 import StructurePage from './pages/StructurePage';
+import VerbsPage from './pages/VerbsPage';
 import './App.css';
 
 const drawerWidth = 260;
@@ -62,6 +63,7 @@ function App() {
     {label:'Future Tense',icon:<CategoryIcon />,to:'/future'},
     {label:'All Tenses',icon:<CategoryIcon />,to:'/all'},
     {label:'Structure',icon:<CategoryIcon />,to:'/structure'},
+    {label:'Verbs',icon:<CategoryIcon />,to:'/verbs'},
     {label:'Practice Exercises',icon:<QuizIcon />,to:'/practice'},
     {label:'Bookmarks',icon:<BookmarkIcon />,to:'/bookmarks'}
   ];
@@ -112,6 +114,7 @@ function App() {
           <Route path="/all" element={<AllTenses/>}/>
           <Route path="/structure" element={<StructurePage/>}/>
           <Route path="/structure/:structureId" element={<StructurePage/>}/>
+          <Route path="/verbs" element={<VerbsPage/>}/>
           <Route path="/tense/:slug" element={<TensePage onNotify={setSnackbar}/>}/>
           <Route path="/practice" element={<Practice/>}/>
           <Route path="/practice/:slug" element={<Practice/>}/>
