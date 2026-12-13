@@ -228,6 +228,10 @@ function TensePage({onNotify}) {
   const prev=tenses[index-1], next=tenses[index+1];
   const filtered=examples.filter(e=>(filter==='All'||e.type===filter)&&(`${e.english} ${e.hindi}`.toLowerCase().includes(exampleQuery.toLowerCase())));
   const bookmarkKey=`example:${tense.slug}`;
+  const structures=[
+    ...tense.structures.map(s=>s[0]==='WH Question'?['Question Word Interrogative',...s.slice(1)]:s),
+    ['Question Word Interrogative Negative',tense.formulaWhNeg]
+  ];
 
   const toggleBookmark=()=>{const next=bookmarks.includes(bookmarkKey)?bookmarks.filter(x=>x!==bookmarkKey):[...bookmarks,bookmarkKey];setBookmarks(next);saveJson('tenseBookmarks',next);onNotify(next.includes(bookmarkKey)?'Tense bookmarked':'Bookmark removed');};
   const toggleExample=(no)=>{const key=`example:${tense.slug}:${no}`;const next=bookmarks.includes(key)?bookmarks.filter(x=>x!==key):[...bookmarks,key];setBookmarks(next);saveJson('tenseBookmarks',next);onNotify(next.includes(key)?'Example bookmarked':'Example bookmark removed');};
@@ -252,9 +256,12 @@ function TensePage({onNotify}) {
       <IconButton color={bookmarks.includes(bookmarkKey)?'secondary':'default'} onClick={toggleBookmark}><BookmarkIcon/></IconButton>
     </Box>
 
-    <Section id="section-2" title="Sentence Structures">
-      <Grid container spacing={2}>{tense.structures.map(s=><Grid key={s[0]} size={{xs:12,md:6}}><Paper sx={{p:2,borderLeft:'4px solid',borderColor:'primary.main'}}>
-        <Typography fontWeight={800}>{s[0]}</Typography><Chip label={s[1]} sx={{my:1}}/><Typography>{s[2]}</Typography>{!hideHindi&&<Typography color="text.secondary">{s[3]}</Typography>}
+    <Section id="section-2" title="Sentence Structures" compact>
+      <Grid container spacing={1}>{structures.map(s=><Grid key={s[0]} size={{xs:12,sm:6,lg:4}}><Paper sx={{p:{xs:1.25,sm:1.5},height:'100%',minWidth:0,borderLeft:'3px solid',borderColor:'primary.main'}}>
+        <Typography variant="subtitle2" fontWeight={800} sx={{mb:0.5}}>{s[0]}</Typography>
+        <Typography variant="body2" sx={{overflowWrap:'anywhere'}}>{s[1]}</Typography>
+        {s[2]&&<Typography variant="body2" sx={{mt:0.75,overflowWrap:'anywhere'}}>{s[2]}</Typography>}
+        {!hideHindi&&s[3]&&<Typography variant="body2" color="text.secondary" sx={{overflowWrap:'anywhere'}}>{s[3]}</Typography>}
       </Paper></Grid>)}</Grid>
     </Section>
 
@@ -301,7 +308,7 @@ function TensePage({onNotify}) {
   </PageWrap>;
 }
 
-function Section({id,title,children}){return <Box id={id} sx={{mb:5,scrollMarginTop:'80px'}}><Typography variant="h4" sx={{fontSize:{xs:'1.7rem',md:'2.2rem'},mb:2}}>{title}</Typography>{children}</Box>;}
+function Section({id,title,children,compact=false}){return <Box id={id} sx={{mb:compact?3:5,scrollMarginTop:'80px'}}><Typography variant="h4" sx={{fontSize:compact?{xs:'1.5rem',md:'1.8rem'}:{xs:'1.7rem',md:'2.2rem'},mb:compact?1:2}}>{title}</Typography>{children}</Box>;}
 
 function RuleCard({rule}) {
   return <Paper sx={{p:2,height:'100%',borderLeft:'4px solid',borderColor:'secondary.main'}}>
