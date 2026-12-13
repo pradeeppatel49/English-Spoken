@@ -55,7 +55,7 @@ export default function VerbsPage() {
         Common English Verbs
       </Typography>
       <Typography color="text.secondary" sx={{ mb: 3 }}>
-        Learn 200 commonly used verbs with V1, V2, V3, Hindi pronunciation, and meaning.
+        Learn {verbs.length} commonly used verbs with V1, V2, V3, Hindi pronunciation, and meaning.
       </Typography>
 
       <Box sx={{ display: 'flex', gap: 2, flexWrap: 'wrap', alignItems: 'center', mb: 2 }}>
